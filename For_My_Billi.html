@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Billi ❤️</title>
+
+<style>
+body{
+    margin:0;
+    background: linear-gradient(135deg,#ff4e8d,#ffb3c6);
+    font-family:'Segoe UI',cursive;
+    color:white;
+}
+
+.container{
+    max-width:430px;
+    margin:auto;
+    padding:20px;
+    text-align:center;
+}
+
+.card{
+    background: rgba(255,255,255,0.18);
+    backdrop-filter: blur(14px);
+    border-radius:30px;
+    padding:25px;
+    box-shadow:0 0 45px rgba(255,0,100,0.5);
+    animation:fadeIn 2s ease;
+}
+
+.main-img{
+    width:190px;
+    height:190px;
+    object-fit:cover;
+    border-radius:50%;
+    border:4px solid white;
+    box-shadow:0 0 30px rgba(255,255,255,0.7);
+}
+
+h1{
+    margin-top:15px;
+    animation:glow 2s infinite alternate;
+}
+
+.heart{
+    font-size:2.5em;
+    animation:beat 1.2s infinite;
+}
+
+p{
+    font-size:1.05em;
+    line-height:1.6;
+}
+
+/* PHOTO GALLERY */
+.gallery{
+    margin-top:25px;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:12px;
+}
+
+.gallery img{
+    width:100%;
+    height:160px;
+    object-fit:cover;
+    border-radius:18px;
+    box-shadow:0 0 20px rgba(255,255,255,0.4);
+}
+
+/* VIDEO SECTION */
+.videos{
+    margin-top:25px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.videos video{
+    width:100%;
+    border-radius:18px;
+    box-shadow:0 0 25px rgba(255,255,255,0.4);
+}
+
+button{
+    background:white;
+    color:#ff3d7f;
+    border:none;
+    padding:12px 22px;
+    border-radius:25px;
+    font-size:1em;
+    margin-top:15px;
+}
+
+#secret{
+    display:none;
+    margin-top:15px;
+}
+
+.footer{
+    margin-top:20px;
+    font-size:1em;
+}
+
+@keyframes beat{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.3);}
+    100%{transform:scale(1);}
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(40px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes glow{
+    from{text-shadow:0 0 5px white;}
+    to{text-shadow:0 0 25px #ffd1dc;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 Background Music -->
+<audio autoplay loop>
+    <source src="EnnaSona.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+<div class="card">
+
+    <!-- MAIN PHOTO -->
+    <img src="saree.jpg" class="main-img">
+
+    <h1>For My Billi 🐱❤️</h1>
+    <div class="heart">💖</div>
+
+    <p>
+        Thank you for coming into my life  
+        and making every moment feel magical.
+    </p>
+
+    <p>
+        This year was beautiful because of you,  
+        and I wish the next one is even more romantic.
+    </p>
+
+    <!-- PHOTO GALLERY -->
+    <div class="gallery">
+        <img src="yellow.jpg">
+        <img src="cute.jpg">
+        <img src="couple.jpg">
+        <img src="saree.jpg">
+    </div>
+
+    <!-- VIDEO MEMORIES -->
+    <div class="videos">
+        <video controls>
+            <source src="video1.mp4" type="video/mp4">
+        </video>
+
+        <video controls>
+            <source src="video2.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <button onclick="document.getElementById('secret').style.display='block'">
+        Tap to read my heart 💌
+    </button>
+
+    <div id="secret">
+        You are my comfort, my happiness,  
+        and my forever New Year wish ❤️
+    </div>
+
+    <div class="footer">
+        From your cutiee janu,<br>
+        urf hubby ❤️
+    </div>
+
+</div>
+</div>
+
+</body>
+</html>
